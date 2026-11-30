@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Y654 Gaming</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Y654</h1>
+  <div id="points">పాయింట్లు: 0</div>
+</header>
+<main>
+  <section id="login" class="card">
+    <h2>లాగిన్</h2>
+    <input id="username" placeholder="యూజర్ పేరు">
+    <input id="password" type="password" placeholder="పాస్‌వర్డ్">
+    <button id="btnLogin">లాగిన్</button>
+    <button id="btnGuest" class="alt">గెస్ట్‌గా ఆడండి</button>
+    <p id="msg"></p>
+  </section>
+
+  <section id="lobby" class="card hidden">
+    <h2>గేమ్ లాబీ</h2>
+    <button id="goTap">టాప్ ఛాలెంజ్</button>
+    <button id="goGuess">నంబర్ గెస్</button>
+    <button id="btnLogout" class="alt">బయటకు</button>
+  </section>
+
+  <section id="tap" class="card hidden">
+    <h2>టాప్ ఛాలెంజ్</h2>
+    <p>10 సెకన్లలో ఎన్నిసార్లు నొక్కగలరు?</p>
+    <p>సమయం: <span id="tapTime">10</span> | టాప్స్: <span id="tapCount">0</span></p>
+    <button id="tapBtn">మొదలుపెట్టు</button>
+    <button class="alt back">వెనక్కి</button>
+  </section>
+
+  <section id="guess" class="card hidden">
+    <h2>నంబర్ గెస్</h2>
+    <p>1 నుంచి 10 మధ్య సంఖ్య ఊహించండి. 3 అవకాశాలు.</p>
+    <input id="guessInput" type="number" min="1" max="10" placeholder="సంఖ్య">
+    <button id="guessBtn">ఊహించు</button>
+    <p id="guessMsg"></p>
+    <button class="alt back">వెనక్కి</button>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
