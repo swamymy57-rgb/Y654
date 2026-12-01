@@ -32,12 +32,12 @@ jobs:
           python-version: "3.12"
 
       - name: Install Gemini SDK
-        run: pip install "google-genai>=3.2.0"
+        run: pip install "google-genai>=2.5.0"
 
       - name: Ask Gemini to develop Y654
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: gemini-3.8-flash
+          GEMINI_MODEL: gemini-2.5-flash
           TASK: ${{ inputs.task }}
         run: |
           cat > agent.py <<'PY'
