@@ -37,7 +37,7 @@ jobs:
       - name: Ask Gemini to develop Y654
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: gemini-2.5-flash
+          GEMINI_MODEL: gemini-3.5-flash
           TASK: ${{ inputs.task }}
         run: |
           cat > agent.py <<'PY'
