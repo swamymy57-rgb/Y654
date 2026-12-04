@@ -1,7 +1,9 @@
 """Main FastAPI application for Y654 Gaming Platform."""
 
+from pathlib import Path
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.staticfiles import StaticFiles
 
 from app.config import settings
 from app.api.router import api_router
@@ -42,3 +44,8 @@ async def health():
         "service": "backend",
         "ai": "ready",
     }
+
+
+_fe = Path(__file__).resolve().parents[2] / "frontend"
+if _fe.exists():
+    app.mount("/static", StaticFiles(directory=str(_fe), html=True), name="frontend")
