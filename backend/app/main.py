@@ -46,6 +46,7 @@ async def health():
     }
 
 
+# Mount frontend static files from root level frontend directory
 _fe = Path(__file__).resolve().parents[2] / "frontend"
 if _fe.exists():
     app.mount("/static", StaticFiles(directory=str(_fe), html=True), name="frontend")

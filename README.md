@@ -7,6 +7,16 @@ An educational virtual gaming simulation platform featuring **Y654 AI**.
 
 ---
 
+## Repository Structure
+
+```
+.
+├── backend/          # FastAPI backend services, AI engine & API routes
+└── frontend/         # Frontend web assets (index.html, app.js, style.css)
+```
+
+---
+
 ## Y654 AI Features
 
 - **AI Gaming Assistant (`/api/v1/ai/chat`)**:
@@ -32,3 +42,10 @@ uvicorn app.main:app --reload --port 8000
 ```
 
 API documentation is available at `http://localhost:8000/docs`.
+
+### Run Frontend
+Open `frontend/index.html` in your browser or serve using a static web server:
+```bash
+cd frontend
+python -m http.server 3000
+```
